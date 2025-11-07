@@ -1,0 +1,7 @@
+python -m venv venv     //  install venv
+
+venv\Scripts\activate   // activate venv
+
+pip install flet[all]   // install flet
+
+python name.file        // start project
